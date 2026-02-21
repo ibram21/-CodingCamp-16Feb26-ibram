@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+        
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Tambah tugas baru...">
+            <input type="date" id="dateInput">
+            <button id="addBtn">+</button>
+        </div>
+
+        <div class="controls">
+            <button id="filterBtn">FILTER</button>
+            <button id="deleteAllBtn">DELETE ALL</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>TUGAS</th>
+                    <th>TANGGAL</th>
+                    <th>STATUS</th>
+                    <th>AKSI</th>
+                </tr>
+            </thead>
+            <tbody id="todoTableBody">
+                </tbody>
+        </table>
+        <p id="noTaskMsg">No task found</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

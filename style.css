@@ -1,0 +1,51 @@
+body {
+    background-color: #12122b;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    background-color: #1e1e3f;
+    padding: 30px;
+    border-radius: 12px;
+    width: 600px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.input-group, .controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    background: #2a2a4d;
+    border: 1px solid #3f3f6e;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    flex: 1;
+}
+
+button {
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+
+#addBtn { background-color: #7c7cfc; color: white; }
+#deleteAllBtn { background-color: #7c7cfc; color: white; }
+#filterBtn { background: transparent; border: 1px solid #444; color: white; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th { text-align: left; padding: 10px; border-bottom: 1px solid #3f3f6e; }
+td { padding: 10px; border-bottom: 1px solid #2a2a4d; }
